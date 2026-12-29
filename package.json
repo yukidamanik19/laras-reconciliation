@@ -1,0 +1,11 @@
+{
+  "name": "laras-reconciliation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"build":"node build.cjs", "test":"node --test test.cjs"},
+  "engines":{"node":">=20"},
+  "devDependencies": {
+    "lucide": "1.8.0",
+    "xlsx":"https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}

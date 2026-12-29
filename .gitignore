@@ -1,0 +1,12 @@
+# Deny by default. Explicitly allow reviewed source files only.
+*
+!/.gitignore
+!/README.md
+!/package.json
+!/package-lock.json
+!/build.cjs
+!/test.cjs
+!/engine.js
+!/app.js
+!/flow.js
+!/index.html

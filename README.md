@@ -2,6 +2,25 @@
 
 An Indonesian-language browser demo that matches incoming transfers to invoices. A reviewer can see **why** an item was flagged, compare candidates, record a decision and export the results. All built-in examples are generated locally.
 
+![Laras dashboard with 510 synthetic transfers, 481 automatic matches and 29 items for review](docs/dashboard.png)
+
+*Demo snapshot.* Of 510 synthetic transfers, 29 need a closer look. The dashboard groups them by reason so a reviewer can choose where to start.
+
+<details>
+<summary><strong>See how Laras handles a missing invoice ID</strong></summary>
+
+The payer label `MATRIX NOV` almost matches `MATRIX NOVA`. The model ranks INV-33 first, but the receiving account differs from the invoice instructions. The reviewer can record a decision or request more evidence.
+
+![Invoice candidates and account mismatch in the Laras review panel](docs/review.png)
+
+</details>
+
+## System architecture
+
+![Laras reads input in the browser, finds invoice candidates, checks rules and presents flagged payments for human review](docs/architecture.svg)
+
+A unique invoice ID takes priority. When the reference is missing, a local logistic regression model ranks candidates. Comparing accounts separately keeps misdirected payments visible.
+
 ## Run
 
 Use Node.js 20+ and npm. From this directory:

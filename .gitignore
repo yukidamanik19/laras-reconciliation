@@ -10,3 +10,9 @@
 !/app.js
 !/flow.js
 !/index.html
+
+# Reviewed portfolio visuals
+!/docs/
+!/docs/dashboard.png
+!/docs/review.png
+!/docs/architecture.svg
